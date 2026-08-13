@@ -1,0 +1,9 @@
+Time=0  Q=0000
+Time=20 Q=0001
+Time=30 Q=0011
+Time=40 Q=0111
+Time=50 Q=1111
+Time=60 Q=1110
+Time=70 Q=1100
+Time=80 Q=1000
+Time=90 Q=0000
